@@ -40,6 +40,15 @@ Python For Beginners/python-hello-world/submission-0.py
 
 ---
 
+## Browse the synced Java solutions
+
+| Problem | Submissions |
+| --- | --- |
+| Concatenation of Array | [Java solution](Data%20Structures%20%26%20Algorithms/concatenation-of-array/submission-0.java) |
+| Duplicate Integer | [Version 1](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-0.java), [version 2](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-1.java), [version 3](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-2.java) |
+| Is Anagram | [Java solution](Data%20Structures%20%26%20Algorithms/is-anagram/submission-0.java) |
+| Two Integer Sum | [Java solution](Data%20Structures%20%26%20Algorithms/two-integer-sum/submission-0.java) |
+
 ## Supported languages
 
 | Language | Extension |
